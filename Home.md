@@ -15,7 +15,7 @@ The original 12 aspects and 14 classes defined.
 ## [Clash Class](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Clash-Class)
 Class x Class, 91 total combinations.
 
-## Clash Aspect
+## [Clash Aspect](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Clash-Aspect)
 Aspect x Aspect, 66 total combinations.
 
 ## Classpects
