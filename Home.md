@@ -12,7 +12,7 @@ A basic guide to clas(s/h)pecting.
 ## [OG Classes and Aspects](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/OG-Classes-and-Aspects)
 The original 12 aspects and 14 classes defined.
 
-## Clash Class
+## [Clash Class](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Clash-Class)
 Class x Class, 91 total combinations.
 
 ## Clash Aspect
