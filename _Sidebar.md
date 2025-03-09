@@ -12,7 +12,7 @@
 
 [Double Clashpects](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Double-Clashpects)
 
-Quizzes
+[Quizzzes](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Quiz-Page)
 
 Extended Zodiac & Moons
 
