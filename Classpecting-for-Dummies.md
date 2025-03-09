@@ -188,7 +188,7 @@ Ones who can MOVE their aspect(s): The Knight ; The Page ; The Rogue ; The Th
 
 Ones who can CHANGE their aspect(s): The Heir ; The Mage ; The Seer ; The Witch ; Heir-Mage ; Heir-Seer ; Heir-Witch ; Mage-Seer ; Mage-Witch ; Seer-Witch
 
-Aspect Grouping
+<h2 id="Aspect Grouping" data-mw-section-id="1">Aspect Grouping</h2>
 
 There are twelve (12) original aspects, and sixty-six (66) clash aspects to make a combined total of seventy-eight (78) aspects.
 
@@ -216,26 +216,27 @@ Because each of the original classes are classified as either Passive or Active,
 
 Active-Active Classes: with (1) being the most active classes, and (21) being more neutral classes.
 
-(1) [Lord-Witch](https://ultra-clashpects.fandom.com/wiki/Lord-Witch)	~	(2) [Lord-Maid](https://ultra-clashpects.fandom.com/wiki/Lord-Maid)	~	(3) [Lord-Prince](https://ultra-clashpects.fandom.com/wiki/Lord-Prince)	~	(4) [Knight-Lord](https://ultra-clashpects.fandom.com/wiki/Knight-Lord)	~	(5) [Lord-Thief](https://ultra-clashpects.fandom.com/wiki/Lord-Thief)	~	(6) [Lord-Mage](https://ultra-clashpects.fandom.com/wiki/Lord-Mage)	~	(7) [Maid-Witch](https://ultra-clashpects.fandom.com/wiki/Maid-Witch)
-(8) [Prince-Witch](https://ultra-clashpects.fandom.com/wiki/Prince-Witch)	~	(9) [Knight-Witch](https://ultra-clashpects.fandom.com/wiki/Knight-Witch)	~	(10) [Witch-Thief](https://ultra-clashpects.fandom.com/wiki/Witch-Thief)	~	(11) [Witch-Mage](https://ultra-clashpects.fandom.com/wiki/Witch-Mage)	~	(12) [Maid-Prince](https://ultra-clashpects.fandom.com/wiki/Maid-Prince)	~	(13) [Maid-Knight](https://ultra-clashpects.fandom.com/wiki/Maid-Knight)	~	(14) [Maid-Thief](https://ultra-clashpects.fandom.com/wiki/Maid-Thief)
-(15) [Maid-Mage](https://ultra-clashpects.fandom.com/wiki/Maid-Mage)	~	(16) [Prince-Knight](https://ultra-clashpects.fandom.com/wiki/Prince-Knight)	~	(17) [Prince-Thief](https://ultra-clashpects.fandom.com/wiki/Prince-Thief)	~	(18) [Prince-Mage](https://ultra-clashpects.fandom.com/wiki/Prince-Mage)	~	(19) [Knight-Thief](https://ultra-clashpects.fandom.com/wiki/Knight-Thief)	~	(20) [Knight-Mage](https://ultra-clashpects.fandom.com/wiki/Knight-Mage)	~	(21) [Thief-Mage](https://ultra-clashpects.fandom.com/wiki/Thief-Mage)
+(1) Lord-Witch	~	(2) Lord-Maid	~	(3) Lord-Prince	~	(4) Knight-Lord	~	(5) Lord-Thief	~	(6) Lord-Mage	~	(7) Maid-Witch
+(8) Prince-Witch	~	(9) Knight-Witch	~	(10) Witch-Thief	~	(11) Witch-Mage	~	(12) Maid-Prince	~	(13) Maid-Knight	~	(14) Maid-Thief
+(15) Maid-Mage	~	(16) Prince-Knight	~	(17) Prince-Thief	~	(18) Prince-Mage	~	(19) Knight-Thief	~	(20) Knight-Mage	~	(21) Thief-Mage
 
 Active-Passive Classes: with (1) being closer to a true Active class, and (49) being closer to a true Passive class. From 22 to 28 are the True Neutral classes, which means that they're equal parts Active and Passive.
 
 (1)	~	(2)	~	(3)	~	(4)	~	(5)	~	(6)	~	(7)
 (8)	~	(9)	~	(10)	~	(11)	~	(12)	~	(13)	~	(14)
 (15)	~	(16)	~	(17)	~	(18)	~	(19)	~	(20)	~	(21)
-(22) [Mage-Heir](https://ultra-clashpects.fandom.com/wiki/Mage-Heir)	~	(23) [Prince-Sylph](https://ultra-clashpects.fandom.com/wiki/Prince-Sylph)	~	(24) [Maid-Seer](https://ultra-clashpects.fandom.com/wiki/Maid-Seer)	~	(25) [Lord-Muse](https://ultra-clashpects.fandom.com/wiki/Lord-Muse)	~	(26) [Bard-Witch](https://ultra-clashpects.fandom.com/wiki/Bard-Witch)	~	(27) [Knight-Page](https://ultra-clashpects.fandom.com/wiki/Knight-Page)	~	(28) [Thief-Rogue](https://ultra-clashpects.fandom.com/wiki/Thief-Rogue)
+(22) Mage-Heir	~	(23) Prince-Sylph	~	(24) Maid-Seer	~	(25) Lord-Muse	~	(26) Bard-Witch	~	(27) Knight-Page	~	(28) Thief-Rogue
 (29)	~	(30)	~	(31)	~	(32)	~	(33)	~	(34)	~	(35)
 (36)	~	(37)	~	(38)	~	(39)	~	(40)	~	(41)	~	(42)
 (43)	~	(44)	~	(45)	~	(46)	~	(47)	~	(48)	~	(49)
 
 Passive-Passive Classes: with (1) being more neutral classes, and (21) being the most passive classes.
 
-(1) [Rogue-Heir](https://ultra-clashpects.fandom.com/wiki/Rogue-Heir)	~	(2) [Page-Heir](https://ultra-clashpects.fandom.com/wiki/Page-Heir)	~	(3) [Page-Rogue](https://ultra-clashpects.fandom.com/wiki/Page-Rogue)	~	(4) [Sylph-Heir](https://ultra-clashpects.fandom.com/wiki/Sylph-Heir)	~	(5) [Sylph-Rogue](https://ultra-clashpects.fandom.com/wiki/Sylph-Rogue)	~	(6) [Sylph-Page](https://ultra-clashpects.fandom.com/wiki/Sylph-Page)	~	(7) [Seer-Heir](https://ultra-clashpects.fandom.com/wiki/Seer-Heir)
-(8) [Seer-Rogue](https://ultra-clashpects.fandom.com/wiki/Seer-Rogue)	~	(9) [Seer-Page](https://ultra-clashpects.fandom.com/wiki/Seer-Page)	~	(10) [Seer-Sylph](https://ultra-clashpects.fandom.com/wiki/Seer-Sylph)	~	(11) [Bard-Heir](https://ultra-clashpects.fandom.com/wiki/Bard-Heir)	~	(12) [Bard-Rogue](https://ultra-clashpects.fandom.com/wiki/Bard-Rogue)	~	(13) [Bard-Page](https://ultra-clashpects.fandom.com/wiki/Bard-Page)	~	(14) [Bard-Sylph](https://ultra-clashpects.fandom.com/wiki/Bard-Sylph)
-(15) [Bard-Seer](https://ultra-clashpects.fandom.com/wiki/Bard-Seer)	~	(16) [Muse-Heir](https://ultra-clashpects.fandom.com/wiki/Muse-Heir)	~	(17) [Muse-Rogue](https://ultra-clashpects.fandom.com/wiki/Muse-Rogue)	~	(18) [Muse-Page](https://ultra-clashpects.fandom.com/wiki/Muse-Page)	~	(19) [Muse-Sylph](https://ultra-clashpects.fandom.com/wiki/Muse-Sylph)	~	(20) [Muse-Seer](https://ultra-clashpects.fandom.com/wiki/Muse-Seer)	~	(21) [Muse-Bard](https://ultra-clashpects.fandom.com/wiki/Muse-Bard)
-Joke Classpects
+(1) Rogue-Heir	~	(2) Page-Heir	~	(3) Page-Rogue	~	(4) Sylph-Heir	~	(5) Sylph-Rogue	~	(6) Sylph-Page	~	(7) Seer-Heir
+(8) Seer-Rogue	~	(9) Seer-Page	~	(10) Seer-Sylph	~	(11) Bard-Heir	~	(12) Bard-Rogue	~	(13) Bard-Page	~	(14) Bard-Sylph
+(15) Bard-Seer	~	(16) Muse-Heir	~	(17) Muse-Rogue	~	(18) Muse-Page	~	(19) Muse-Sylph	~	(20) Muse-Seer	~	(21) Muse-Bard
+
+<h2 id="Joke Classpects" data-mw-section-id="1">Joke Classpects</h2>
 
 There have been a number of different Joke Classes and Aspects that have been talked about by the creators of Homestuck. Of course, we Homestuck fans have taken these jokes and ran with them, giving them real designs and definitions.
 
