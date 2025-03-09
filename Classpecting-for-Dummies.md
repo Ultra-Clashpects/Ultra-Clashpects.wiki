@@ -1,0 +1,5 @@
+So, what is Classpecting? Classpecting is basically a personality system from the webcomic called Homestuck and it, in the comic, is a system granted to players of a game called SBURB / SGRUB and it grants the player a set of magical powers depending on what their classpect is. There is a total of fourteen (14) original classes and twelve (12) aspects in Homestuck, but in the clashpecting world there's a lot more.
+
+In the world of Clashpecting, which means to have more than one classpect, there's a total of ninety-one (91) classes and sixty-six (66) aspects, making a combined total of one-hundred-five (105) classes and seventy-eight (78) aspects. There's way too many different combinations of these classes and aspects, with each clas(s/h)pect having at least one class and one aspect (1:1) and at most two classes and two aspect (2:2). You can also have one class and two aspects (1:2) or two classes and one aspect (2:1).
+
+With that basic explanation of what classpecting is, we can move onto the more delicate parts of classpecting.
