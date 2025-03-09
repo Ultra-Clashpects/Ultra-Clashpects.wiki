@@ -30,7 +30,7 @@ The 2:2 clashpects, 6006 total combinations.
 ## [Quizzzes](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Quiz-Page)
 The page with links to all my quizzes I've made to assign clas(s/h)pects.
 
-## Extended Zodiac & Moons
+## [Extended Zodiac & Moons](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Extended-Zodiac-and-Moons)
 The page with all the links and information about the extended zodiacs as well as the two dreamer moons.
 
 ## Collspecting
