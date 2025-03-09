@@ -9,30 +9,43 @@ Here are some redirects and links to various other pages on this wiki:
 ## [Classpecting for Dummies](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Classpecting-for-Dummies)
 A basic guide to clas(s/h)pecting.
 
-➛ [OG Classes and Aspects](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/OG-Classes-and-Aspects): The original 12 aspects and 14 classes defined.
+## [OG Classes and Aspects](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/OG-Classes-and-Aspects)
+The original 12 aspects and 14 classes defined.
 
-➛ Clash Class: Class x Class, 91 total combinations.
+## Clash Class
+Class x Class, 91 total combinations.
 
-➛ Clash Aspect: Aspect x Aspect, 66 total combinations.
+## Clash Aspect
+Aspect x Aspect, 66 total combinations.
 
-➛ Classpects: The original 168 classpects, now including the Muse and Lord.
+## Classpects
+The original 168 classpects, now including the Muse and Lord.
 
-➛ Single Clashpects: The 1:2 and 2:1 clashpects, 924 1:2 clashpects and 1092 2:1 clashpects.
+## Single Clashpects
+The 1:2 and 2:1 clashpects, 924 1:2 clashpects and 1092 2:1 clashpects.
 
-➛ Double Clashpects: The 2:2 clashpects, 6006 total combinations.
+## Double Clashpects
+The 2:2 clashpects, 6006 total combinations.
 
-➛ Quizzes: The page with links to all my quizzes I've made to assign clas(s/h)pects.
+## Quizzes
+The page with links to all my quizzes I've made to assign clas(s/h)pects.
 
-➛ Extended Zodiac & Moons: The page with all the links and information about the extended zodiacs as well as the two dreamer moons.
+## Extended Zodiac & Moons
+The page with all the links and information about the extended zodiacs as well as the two dreamer moons.
 
-➛ Collspecting: A page about Collective Classpecting.
+## Collspecting
+A page about Collective Classpecting.
 
-➛ Vague Rules: This is the page on Tumblr where I vaguely drafted up some rules to clashpecting.
+## Vague Rules
+ This is the page on Tumblr where I vaguely drafted up some rules to clashpecting.
 
-➛ Disambiguation Pages: Because all of this stuff gets really complicated.
+## Disambiguation Pages
+Because all of this stuff gets really complicated.
 
-➛ CyanideSnackz: The official Ultra Clashpects Homestuck adventure.
+## CyanideSnackz
+The official Ultra Clashpects Homestuck adventure.
 
-➛ Other Homestuck Stuff: For the not clashpects stuff that I want to talk about.
+## Other Homestuck Stuff
+For the not clashpects stuff that I want to talk about.
 
-➛ Ultra Clashpect's Tumblr and Ultra Clashpect's Instagram.
+## Ultra Clashpect's Tumblr and Ultra Clashpect's Instagram.
