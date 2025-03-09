@@ -1,4 +1,4 @@
-Classpecting for Dummies
+[Classpecting for Dummies](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Classpecting-for-Dummies)
 
 OG Classes and Aspects
 
