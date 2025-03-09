@@ -14,7 +14,7 @@
 
 [Quizzzes](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Quiz-Page)
 
-Extended Zodiac & Moons
+[Extended Zodiac & Moons](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Extended-Zodiac-and-Moons)
 
 Collspecting
 
