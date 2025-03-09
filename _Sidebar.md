@@ -2,7 +2,7 @@
 
 [OG Classes and Aspects](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/OG-Classes-and-Aspects)
 
-Clash Class
+[Clash Class](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Clash-Class)
 
 Clash Aspect
 
