@@ -1,6 +1,7 @@
 [Classpecting for Dummies](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Classpecting-for-Dummies)
 
 [OG Classes and Aspects](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/OG-Classes-and-Aspects)
+
 Clash Class
 
 Clash Aspect
