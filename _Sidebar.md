@@ -6,7 +6,7 @@
 
 [Clash Aspect](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Clash-Aspect)
 
-Classpects
+[Classpects](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Classpects)
 
 Single Clashpects
 
