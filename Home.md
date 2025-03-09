@@ -8,7 +8,7 @@ Here are some redirects and links to various other pages on this wiki:
 
 ➛ [Classpecting for Dummies](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Classpecting-for-Dummies): A basic guide to clas(s/h)pecting.
 
-➛ OG Classes and Aspects: The original 12 aspects and 14 classes defined.
+➛ [OG Classes and Aspects](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/OG-Classes-and-Aspects): The original 12 aspects and 14 classes defined.
 
 ➛ Clash Class: Class x Class, 91 total combinations.
 
