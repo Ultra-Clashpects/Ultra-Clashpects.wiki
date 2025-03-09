@@ -4,7 +4,7 @@
 
 [Clash Class](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Clash-Class)
 
-Clash Aspect
+[Clash Aspect](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Clash-Aspect)
 
 Classpects
 
