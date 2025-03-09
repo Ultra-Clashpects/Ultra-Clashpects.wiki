@@ -24,7 +24,7 @@ The original 168 classpects, now including the Muse and Lord.
 ## [Single Clashpects](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Single-Classpects)
 The 1:2 and 2:1 clashpects, 924 1:2 clashpects and 1092 2:1 clashpects.
 
-## Double Clashpects
+## [Double Clashpects](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Double-Clashpects)
 The 2:2 clashpects, 6006 total combinations.
 
 ## Quizzes
