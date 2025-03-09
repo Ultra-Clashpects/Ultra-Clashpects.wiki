@@ -8,7 +8,7 @@
 
 [Classpects](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Classpects)
 
-Single Clashpects
+[Single Clashpects](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Single-Classpects)
 
 Double Clashpects
 
