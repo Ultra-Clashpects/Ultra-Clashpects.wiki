@@ -107,6 +107,33 @@ With that basic explanation of what classpecting is, we can move onto the more d
 (8) Prince-Witch | ~ | (9) Knight-Witch | ~ | (10) Witch-Thief | ~ | (11) Witch-Mage | ~ | (12) Maid-Prince | ~ | (13) Maid-Knight | ~ | (14) Maid-Thief
 (15) Maid-Mage | ~ | (16) Prince-Knight | ~ | (17) Prince-Thief | ~ | (18) Prince-Mage | ~ | (19) Knight-Thief | ~ | (20) Knight-Mage | ~ | (21) Thief-Mage
 
+<p id="mwATY"><b id="mwATc">Active-Passive Classes</b>: with (1) being closer to a true Active class, and (49) being closer to a true Passive class. From 22 to 28 are the True Neutral classes, which means that they're equal parts Active and Passive. </p>
+
+(1) | ~ | (2) | ~ | (3) | ~ | (4) | ~ | (5) | ~ | (6) | ~ | (7)
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+(8) | ~ | (9) | ~ | (10) | ~ | (11) | ~ | (12) | ~ | (13) | ~ | (14)
+(15) | ~ | (16) | ~ | (17) | ~ | (18) | ~ | (19) | ~ | (20) | ~ | (21)
+(22) Mage-Heir | ~ | (23) Prince-Sylph | ~ | (24) Maid-Seer | ~ | (25) Lord-Muse | ~ | (26) Bard-Witch | ~ | (27) Knight-Page | ~ | (28) Thief-Rogue
+(29) | ~ | (30) | ~ | (31) | ~ | (32) | ~ | (33) | ~ | (34) | ~ | (35)
+(36) | ~ | (37) | ~ | (38) | ~ | (39) | ~ | (40) | ~ | (41) | ~ | (42)
+(43) | ~ | (44) | ~ | (45) | ~ | (46) | ~ | (47) | ~ | (48) | ~ | (49)
+
+
+<hr id="mwAec">Active-Passive Classes: with (1) being closer to a true Active class, and (49) being closer to a true Passive class. From 22 to 28 are the True Neutral classes, which means that they're equal parts Active and Passive.
+
+(1)	~	(2)	~	(3)	~	(4)	~	(5)	~	(6)	~	(7)
+(8)	~	(9)	~	(10)	~	(11)	~	(12)	~	(13)	~	(14)
+(15)	~	(16)	~	(17)	~	(18)	~	(19)	~	(20)	~	(21)
+(22) [Mage-Heir](https://ultra-clashpects.fandom.com/wiki/Mage-Heir)	~	(23) [Prince-Sylph](https://ultra-clashpects.fandom.com/wiki/Prince-Sylph)	~	(24) [Maid-Seer](https://ultra-clashpects.fandom.com/wiki/Maid-Seer)	~	(25) [Lord-Muse](https://ultra-clashpects.fandom.com/wiki/Lord-Muse)	~	(26) [Bard-Witch](https://ultra-clashpects.fandom.com/wiki/Bard-Witch)	~	(27) [Knight-Page](https://ultra-clashpects.fandom.com/wiki/Knight-Page)	~	(28) [Thief-Rogue](https://ultra-clashpects.fandom.com/wiki/Thief-Rogue)
+(29)	~	(30)	~	(31)	~	(32)	~	(33)	~	(34)	~	(35)
+(36)	~	(37)	~	(38)	~	(39)	~	(40)	~	(41)	~	(42)
+(43)	~	(44)	~	(45)	~	(46)	~	(47)	~	(48)	~	(49)
+
+Passive-Passive Classes: with (1) being more neutral classes, and (21) being the most passive classes.
+
+(1) [Rogue-Heir](https://ultra-clashpects.fandom.com/wiki/Rogue-Heir)	~	(2) [Page-Heir](https://ultra-clashpects.fandom.com/wiki/Page-Heir)	~	(3) [Page-Rogue](https://ultra-clashpects.fandom.com/wiki/Page-Rogue)	~	(4) [Sylph-Heir](https://ultra-clashpects.fandom.com/wiki/Sylph-Heir)	~	(5) [Sylph-Rogue](https://ultra-clashpects.fandom.com/wiki/Sylph-Rogue)	~	(6) [Sylph-Page](https://ultra-clashpects.fandom.com/wiki/Sylph-Page)	~	(7) [Seer-Heir](https://ultra-clashpects.fandom.com/wiki/Seer-Heir)
+(8) [Seer-Rogue](https://ultra-clashpects.fandom.com/wiki/Seer-Rogue)	~	(9) [Seer-Page](https://ultra-clashpects.fandom.com/wiki/Seer-Page)	~	(10) [Seer-Sylph](https://ultra-clashpects.fandom.com/wiki/Seer-Sylph)	~	(11) [Bard-Heir](https://ultra-clashpects.fandom.com/wiki/Bard-Heir)	~	(12) [Bard-Rogue](https://ultra-clashpects.fandom.com/wiki/Bard-Rogue)	~	(13) [Bard-Page](https://ultra-clashpects.fandom.com/wiki/Bard-Page)	~	(14) [Bard-Sylph](https://ultra-clashpects.fandom.com/wiki/Bard-Sylph)
+(15) [Bard-Seer](https://ultra-clashpects.fandom.com/wiki/Bard-Seer)	~	(16) [Muse-Heir](https://ultra-clashpects.fandom.com/wiki/Muse-Heir)	~	(17) [Muse-Rogue](https://ultra-clashpects.fandom.com/wiki/Muse-Rogue)	~	(18) [Muse-Page](https://ultra-clashpects.fandom.com/wiki/Muse-Page)	~	(19) [Muse-Sylph](https://ultra-clashpects.fandom.com/wiki/Muse-Sylph)	~	(20) [Muse-Seer](https://ultra-clashpects.fandom.com/wiki/Muse-Seer)	~	(21) [Muse-Bard](https://ultra-clashpects.fandom.com/wiki/Muse-Bard)
 
 <hr id="mwAec">
 <h2 id="Joke_Classpects" data-mw-section-id="8">Joke Classpects</h2>
