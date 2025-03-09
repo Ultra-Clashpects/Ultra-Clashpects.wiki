@@ -10,7 +10,7 @@
 
 [Single Clashpects](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Single-Classpects)
 
-Double Clashpects
+[Double Clashpects](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Double-Clashpects)
 
 Quizzes
 
