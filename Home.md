@@ -27,7 +27,7 @@ The 1:2 and 2:1 clashpects, 924 1:2 clashpects and 1092 2:1 clashpects.
 ## [Double Clashpects](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Double-Clashpects)
 The 2:2 clashpects, 6006 total combinations.
 
-## Quizzes
+## [Quizzzes](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Quiz-Page)
 The page with links to all my quizzes I've made to assign clas(s/h)pects.
 
 ## Extended Zodiac & Moons
