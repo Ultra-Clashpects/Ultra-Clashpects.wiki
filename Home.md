@@ -21,7 +21,7 @@ Aspect x Aspect, 66 total combinations.
 ## [Classpects](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Classpects)
 The original 168 classpects, now including the Muse and Lord.
 
-## Single Clashpects
+## [Single Clashpects](https://github.com/Ultra-Clashpects/Ultra-Clashpects/wiki/Single-Classpects)
 The 1:2 and 2:1 clashpects, 924 1:2 clashpects and 1092 2:1 clashpects.
 
 ## Double Clashpects
